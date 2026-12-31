@@ -12,6 +12,7 @@ from langchain_core.tools import tool
 from dotenv import load_dotenv
 import sqlite3
 import requests
+import asyncio
 
 load_dotenv()
 
